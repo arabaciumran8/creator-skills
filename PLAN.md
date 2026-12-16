@@ -21,3 +21,9 @@ Goal: grow reach, become a full-time content creator, and earn income.
 5. posting-plan
 
 Note: YouTube was reviewed from a screen recording; some titles and numbers were not fully legible.
+
+## Çalışma kuralı
+- Kullanıcı bir video gönderdiğinde `reels-altyazi` skill'ini (repo içinde `reels-altyazi/`) o videoya uygula.
+- Konuşma metnini ve zamanlamayı kontrol et, kısa bir önizleme yap.
+- Altyazılı çıktıyı dosya olarak kullanıcıya gönder ve ne yapıldığını kısaca yaz.
+- Gerçek video yoksa önce örnek bir çıktıyla dene.
